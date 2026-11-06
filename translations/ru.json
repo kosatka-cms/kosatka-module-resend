@@ -1,0 +1,8 @@
+{
+  "strings": {
+    "A key of the Resend account allowed to send email (resend.com/api-keys). The sender address must be of a domain verified there.": "Ключ аккаунта Resend с правом отправлять письма (resend.com/api-keys). Адрес отправителя должен быть на домене, подтверждённом там.",
+    "API key": "API-ключ",
+    "Resend": "Resend",
+    "Sends the site's email through the Resend API (resend.com): a way of sending on the Mail page besides SMTP.": "Отправляет письма сайта через API Resend (resend.com): способ отправки на странице \"Почта\" наряду с SMTP."
+  }
+}
