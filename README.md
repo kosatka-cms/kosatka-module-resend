@@ -43,6 +43,15 @@ Resend, and the Mail page says so. Uninstalling it forgets the key.
 See [Email](https://kosatka-cms.github.io/kosatka/guides/mail/) for the
 rest: the site's emails, their texts, the test email and the log.
 
+## Releases
+
+Each `vX.Y.Z` tag on main publishes a
+[GitHub release](../../releases) with notes from the merged pull
+requests (`.github/workflows/release.yml`). A site with the module sees
+a newer release on its status report; a release fixing a security issue
+has a `## Security` section in its notes, and sites mark it as a
+security update.
+
 ## License
 
 [MIT](LICENSE)
